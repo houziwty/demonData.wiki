@@ -1,0 +1,1 @@
+CacheClient是RedisCacheClient的接口
